@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'sofoi7-lang':'el'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>7 ημέρες με τους Σοφούς</title>
 <meta name="description" content="7 ημέρες με τους Σοφούς: 44 σοφοί — Επίκτητος, Σωκράτης, Πλάτων, Μάρκος Αυρήλιος, Πλούταρχος, Ιπποκράτης, Αίσωπος, οι Επτά Σοφοί, Βούδας, Λάο Τσε, Κομφούκιος, Σπινόζα, Γκιμπράν, Βίκτορ Φρανκλ, η Σοφία της Βίβλου, Γιουνγκ, Άντλερ, Φρομ, Ρότζερς, Carol Dweck και άλλοι. Ένα λόγιο σε απλά νέα ελληνικά, η φιλοσοφία του στη ζωή και μία άσκηση την ημέρα, για το άγχος, τη μοναξιά, τον θυμό, τον ύπνο, τα χρήματα, τις σχέσεις, το νόημα και τη χαρά. Δωρεάν, χωρίς λογαριασμό.">
@@ -246,7 +247,7 @@ a.big{text-align:center;text-decoration:none}
    ===================================================================== */
 (function(){
 'use strict';
-var LANG=(function(){try{var l=localStorage.getItem('sofoi7-lang')||localStorage.getItem('ep7-lang');if(l)return l}catch(e){}return /^el/i.test(navigator.language||'el')?'el':'en'})();
+var LANG=(function(){try{var l=localStorage.getItem('sofoi7-lang')||localStorage.getItem('ep7-lang');if(l)return l}catch(e){}return 'el'})();
 function L(el,en){return LANG==='el'?el:en}
 function T(pair){return pair[LANG==='el'?0:1]}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
